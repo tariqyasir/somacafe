@@ -304,13 +304,13 @@ export const BlockTermsOfService = ({
           <p>
             All User Contributions must comply with the Content Standards set
             out in these Terms of Service. Any User Contribution you post to the
-            site will be considered public and not owned by us. By providing any
-            User Contribution on the website, you grant us and our affiliates
-            and service providers, and each of their and our licensees,
-            successors, and assigns an irrevocable, perpetual, royalty-free
-            right to use, republish, reproduce, modify, perform, display,
-            distribute, and otherwise disclose to third parties any such
-            material for any purpose.
+            site will be considered public. By providing any User Contribution
+            on the website, you grant us and our affiliates and service
+            providers, and each of their and our licensees, successors, and
+            assigns an irrevocable, perpetual, royalty-free right to use,
+            republish, reproduce, modify, perform, display, distribute, and
+            otherwise disclose to third parties any such material for any
+            purpose.
           </p>
           <p>You represent and warrant that:</p>
           <li className="indent-40">
