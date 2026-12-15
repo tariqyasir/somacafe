@@ -1,0 +1,23 @@
+export type StreamControlsData = {
+  isInitialized?: boolean;
+  isLive?: boolean;
+  isCameraShown: boolean;
+  isMuted: boolean;
+  isScreenShareSupported: boolean;
+  isScreenSharing: boolean;
+  volume: number;
+  isMobileView: boolean;
+  isRemoteVideoMuted: boolean;
+  onLiveStart: () => void;
+  onLiveStop: () => void;
+  onScreenShareStart: () => void;
+  onScreenShareStop: () => void;
+  onMute: () => void;
+  onUnmute: () => void;
+  onRemoteVideoMute: () => void;
+  onRemoteVideoUnMute: () => void;
+  onShowCamera: () => void;
+  onHideCamera: () => void;
+  switchWebRTCDevice: (cameraId: string | undefined) => void;
+  onVolumeChange: (value: number) => void;
+};

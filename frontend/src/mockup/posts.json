@@ -1,0 +1,43 @@
+[
+  {
+    "id": "3c0e6ea7940240f13c35c6bf968bb52e-1",
+    "user_id": "6cf884515daf31632c0680e89281c9ec",
+    "parent_post_id": null,
+    "postType": "post",
+    "contentType": "text",
+    "canReply": true,
+    "status": 1,
+    "post": "Morning coffe",
+    "privacy": 1,
+    "mine": true,
+    "created_at": "2022-03-12T15:45:41.000Z",
+    "updated_at": "2022-03-12T15:45:41.000Z",
+    "count_likes": "0",
+    "count_quote": "0",
+    "count_comment": "0",
+    "count_share": "0",
+    "links_meta": "[]",
+    "expired": "0",
+    "mentions": null,
+    "gallery": null,
+    "gif": "",
+    "user": {
+      "id": "6cf884515daf31632c0680e89281c9ec",
+      "username": "averymaple21",
+      "displayName": "Avery Maple",
+      "email": "averymaple21@example.test",
+      "bio": "Demo account 21",
+      "ava_src": "",
+      "profile_background_url": "",
+      "isActive": true,
+      "created_at": "2022-01-16T15:16:13.000Z",
+      "updated_at": "2022-01-16T15:16:13.000Z",
+      "followers_count": 0,
+      "following_count": 0,
+      "birthday": null,
+      "isFollowed": false,
+      "isBlocked": false,
+      "isMuted": false
+    }
+  }
+]

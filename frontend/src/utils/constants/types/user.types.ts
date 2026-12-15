@@ -1,0 +1,23 @@
+export type UserTypes = {
+  id: string;
+  username: string;
+  displayName: string;
+  email: string;
+  bio: string;
+  ava_src: string;
+  profile_background_url: string;
+  isActive: any;
+  created_at: string;
+  updated_at: string;
+  followers_count: number;
+  following_count: number;
+  birthday: any;
+  isFollowed: boolean;
+  isBlocked?: boolean;
+  isMuted?: boolean;
+  isFollow?: boolean;
+  user_id?: string;
+  mine?: boolean;
+  isFollowingMe?: boolean;
+  hash?: string;
+};

@@ -1,0 +1,19 @@
+/* width */
+.chat-message-query::-webkit-scrollbar {
+  width: 0px;
+}
+
+/* Track */
+.chat-message-query::-webkit-scrollbar-track {
+  background: transparent; 
+}
+ 
+/* Handle */
+.chat-message-query::-webkit-scrollbar-thumb {
+  background: #888; 
+}
+
+/* Handle on hover */
+.chat-message-query::-webkit-scrollbar-thumb:hover {
+  background: #555; 
+}

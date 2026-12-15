@@ -1,0 +1,152 @@
+@import "tailwindcss/base";
+@import "tailwindcss/components";
+@import "tailwindcss/utilities";
+
+@import './editor-skin.css';
+@import './toast.css';
+@import './image-crop.css';
+
+:root {
+    --app-height: 100vh;
+}
+
+@layer components {
+  .bg-blur {
+    @apply backdrop-blur-md bg-white-20 dark:bg-dark-20;
+  }
+}
+
+html {
+  @apply text-black h-full bg-[#EFEFEF];
+}
+
+html.dark {
+  @apply text-white bg-fixed bg-gradient-to-b from-[#00243A] to-[#000012]
+}
+
+body {
+  @apply font-body;
+}
+
+html, body {
+  @apply text-sm xl:text-16;
+}
+
+/* Autofill styles */
+input:-webkit-autofill,
+input:-webkit-autofill:hover, 
+input:-webkit-autofill:focus, 
+input:-webkit-autofill:active{
+    -webkit-box-shadow: 0 0 0 30px white inset !important;
+}
+
+input:-webkit-autofill {
+  -webkit-text-fill-color: #191919 !important;
+}
+
+/* Custom scroll */
+.rcs-custom-scroll {
+  min-height: 0;
+  min-width: 0;
+}
+.rcs-custom-scroll .rcs-outer-container {
+  overflow: hidden;
+}
+.rcs-custom-scroll .rcs-outer-container .rcs-positioning {
+  position: relative;
+}
+.rcs-custom-scroll .rcs-outer-container:hover .rcs-custom-scrollbar {
+  opacity: 1;
+  transition-duration: 0.2s;
+}
+.rcs-custom-scroll .rcs-inner-container {
+  overflow-x: hidden;
+  overflow-y: scroll;
+  -webkit-overflow-scrolling: touch;
+}
+.rcs-custom-scroll .rcs-inner-container:after {
+  content: "";
+  position: absolute;
+  top: 0;
+  right: 0;
+  left: 0;
+  height: 0;
+  background-image: linear-gradient(
+    to bottom,
+    rgba(0, 0, 0, 0.2) 0%,
+    rgba(0, 0, 0, 0.05) 60%,
+    rgba(0, 0, 0, 0) 100%
+  );
+  pointer-events: none;
+  transition: height 0.1s ease-in;
+  will-change: height;
+}
+.rcs-custom-scroll .rcs-inner-container.rcs-content-scrolled:after {
+  height: 5px;
+  transition: height 0.15s ease-out;
+}
+.rcs-custom-scroll.rcs-scroll-handle-dragged .rcs-inner-container {
+  user-select: none;
+}
+.rcs-custom-scroll .rcs-custom-scrollbar {
+  position: absolute;
+  height: 100%;
+  width: 6px;
+  right: 3px;
+  opacity: 0;
+  z-index: 1;
+  transition: opacity 0.4s ease-out;
+  padding: 6px 0;
+  box-sizing: border-box;
+  will-change: opacity;
+  pointer-events: none;
+}
+.rcs-custom-scroll .rcs-custom-scrollbar.rcs-custom-scrollbar-rtl {
+  right: auto;
+  left: 3px;
+}
+.rcs-custom-scroll.rcs-scroll-handle-dragged .rcs-custom-scrollbar {
+  opacity: 1;
+}
+.rcs-custom-scroll .rcs-custom-scroll-handle {
+  position: absolute;
+  width: 100%;
+  top: 0;
+}
+.rcs-custom-scroll .rcs-inner-handle {
+  height: calc(100% - 12px);
+  margin-top: 6px;
+  border-radius: 3px;
+}
+
+aside.emoji-picker-react {
+  @apply !shadow-none;
+}
+
+.container {
+  @apply max-w-[1536px] w-full;
+}
+
+button, [type="button"] {
+  @apply appearance-none;
+}
+
+img {
+  @apply inline-block;
+}
+
+.fade-in {
+  opacity: 0;
+  transition: opacity 0.5s ease-in;
+}
+
+.fade-in.visible {
+  opacity: 1;
+}
+
+.parsed-content p span {
+  color: inherit !important;
+  font-family: inherit !important;
+  font-size: inherit !important;
+  white-space-collapse: inherit !important;
+}

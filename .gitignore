@@ -1,0 +1,8 @@
+# Each app has its own .gitignore; these apply repo-wide.
+node_modules/
+.env
+.env.*
+!env.sample
+*.log
+.DS_Store
+Thumbs.db

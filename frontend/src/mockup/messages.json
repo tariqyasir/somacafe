@@ -1,0 +1,37 @@
+{
+  "pages": [
+    {
+      "prevCursor": "1",
+      "data": [
+        {
+          "createdAt": 1644677477,
+          "msg": "Hello",
+          "sentAt": "2022-02-12T14:51:17.000Z",
+          "mine": true,
+          "id": "id-1",
+          "from": "id-54312",
+          "seen": true,
+          "user": {
+            "name": "Some",
+            "img": "",
+            "username": "some"
+          }
+        },
+        {
+          "createdAt": 1644678636,
+          "msg": "Hi",
+          "sentAt": "2022-02-12T15:10:36.000Z",
+          "mine": false,
+          "seen": true,
+          "id": "id-2",
+          "from": "id-12345",
+          "user": {
+            "name": "Some",
+            "img": "",
+            "username": "some"
+          }
+        }
+      ]
+    }
+  ]
+}

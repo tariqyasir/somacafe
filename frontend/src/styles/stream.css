@@ -1,0 +1,10 @@
+.stream-post {
+  height: 30vh;
+  width: 100%;
+}
+
+@media screen and (min-width: 481px) {
+  .stream-post {
+    height: 50vh;
+  }
+}
