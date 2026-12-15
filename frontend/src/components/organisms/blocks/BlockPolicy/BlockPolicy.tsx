@@ -292,8 +292,8 @@ export const BlockPolicy = ({ className }: BlockPolicyProps) => {
           <li className="indent-40">
             To contractors, service providers, and other third parties we use to
             support our business and who are bound by contractual obligations to
-            keep personal information confidential and use it only for the
-            purposes for which we disclose it to them.
+            keep personal information private and use it only for the purposes
+            for which we disclose it to them.
           </li>
           <li className="indent-40">
             To a buyer or other successor in the event of a merger, divestiture,
@@ -363,12 +363,12 @@ export const BlockPolicy = ({ className }: BlockPolicyProps) => {
             The safety and security of your information also depends on you.
             Most information on the Website is public. Where we have given you
             (or where you have chosen) a password for access to certain parts of
-            our website, you are responsible for keeping this password
-            confidential. We ask you not to share your password with anyone. We
-            urge you to be careful about giving out information in public areas
-            of the Website like message boards. The information you share in
-            public areas may be viewed by any user of the Website, whether that
-            user is registered on the site or not.
+            our website, you are responsible for keeping this password private.
+            We ask you not to share your password with anyone. We urge you to be
+            careful about giving out information in public areas of the Website
+            like message boards. The information you share in public areas may
+            be viewed by any user of the Website, whether that user is
+            registered on the site or not.
           </p>
           <p>
             Unfortunately, the transmission of information via the internet is

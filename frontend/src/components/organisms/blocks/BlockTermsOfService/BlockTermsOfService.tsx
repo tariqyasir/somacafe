@@ -94,15 +94,15 @@ export const BlockTermsOfService = ({
           <p>
             If you choose, or are provided with, a username, password, or any
             other piece of information as part of our security procedures, you
-            must treat such information as confidential, and you must not
-            disclose it to any other person or entity. You also acknowledge that
-            your account is personal to you and agree not to provide any other
-            person with access to this Website or portions of it using your
-            username, password, or other security information. You agree to
-            notify us immediately of any unauthorized access to or use of your
-            username or password or any other breach of security. You should use
-            caution when accessing your account from a public or shared computer
-            so that others are not able to view or record your password or other
+            must keep such information private, and you must not disclose it to
+            any other person or entity. You also acknowledge that your account
+            is personal to you and agree not to provide any other person with
+            access to this Website or portions of it using your username,
+            password, or other security information. You agree to notify us
+            immediately of any unauthorized access to or use of your username or
+            password or any other breach of security. You should use caution
+            when accessing your account from a public or shared computer so that
+            others are not able to view or record your password or other
             personal information.
           </p>
 
@@ -122,8 +122,8 @@ export const BlockTermsOfService = ({
             displays, images, video, and audio, and the design, selection, and
             arrangement thereof) are owned by the Company, its licensors, or
             other providers of such material and are protected by United States
-            and international copyright, trademark, patent, trade secret, and
-            other intellectual property or proprietary rights laws.
+            and international copyright, trademark, patent and other
+            intellectual property laws.
           </p>
           <p>
             These Terms of Service permit you to use the website for your
@@ -166,8 +166,8 @@ export const BlockTermsOfService = ({
             Modify copies of any materials from this site.
           </li>
           <li className="indent-40">
-            Delete or alter any copyright, trademark, or other proprietary
-            rights notices from copies of materials from this site.
+            Delete or alter any copyright, trademark, or other ownership rights
+            notices from copies of materials from this site.
           </li>
           <p>
             If you wish to make any use of material on the Website other than
@@ -304,13 +304,13 @@ export const BlockTermsOfService = ({
           <p>
             All User Contributions must comply with the Content Standards set
             out in these Terms of Service. Any User Contribution you post to the
-            site will be considered non-confidential and non-proprietary. By
-            providing any User Contribution on the website, you grant us and our
-            affiliates and service providers, and each of their and our
-            licensees, successors, and assigns an irrevocable, perpetual,
-            royalty-free right to use, republish, reproduce, modify, perform,
-            display, distribute, and otherwise disclose to third parties any
-            such material for any purpose.
+            site will be considered public and not owned by us. By providing any
+            User Contribution on the website, you grant us and our affiliates
+            and service providers, and each of their and our licensees,
+            successors, and assigns an irrevocable, perpetual, royalty-free
+            right to use, republish, reproduce, modify, perform, display,
+            distribute, and otherwise disclose to third parties any such
+            material for any purpose.
           </p>
           <p>You represent and warrant that:</p>
           <li className="indent-40">
@@ -450,8 +450,8 @@ export const BlockTermsOfService = ({
             not fall foul of this rule.
           </li>
           <li className="indent-40">
-            Infringe any patent, trademark, trade secret, copyright, or other
-            intellectual property or other rights of any other person.
+            Infringe any patent, trademark, copyright, or other intellectual
+            property or other rights of any other person.
           </li>
           <li className="indent-40">
             Violate the legal rights (including the rights of publicity and

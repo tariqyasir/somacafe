@@ -282,8 +282,7 @@ export const BlockAffiliate = ({ className }: BlockAffiliateProps) => {
           <p>
             We will provide you with data relating to Program Fees (“Reporting
             Data”). You acknowledge and agree that all Reporting Data is and
-            will at all times be exclusively owned by us and will remain our
-            confidential information.
+            will at all times be exclusively owned by us.
           </p>
         </CMSParagraph>
       </Collapse>

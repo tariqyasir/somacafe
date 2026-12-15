@@ -47,8 +47,8 @@ export const BlockCaliforniaPrivacyPolicy = ({
           <p>
             health or medical information covered by the Health Insurance
             Portability and Accountability Act of 1996 (HIPAA) and the
-            California Confidentiality of Medical Information Act (CMIA),
-            clinical trial data, or other qualifying research data;
+            California medical information privacy law (CMIA), clinical trial
+            data, or other qualifying research data;
           </p>
           <p>
             personal information covered by certain sector-specific privacy
@@ -308,8 +308,8 @@ export const BlockCaliforniaPrivacyPolicy = ({
             We may share your personal information by disclosing it to a third
             party for a business purpose. We only make these business purpose
             disclosures under written contracts that describe the purposes,
-            require the recipient to keep the personal information confidential,
-            and prohibit using the disclosed information for any purpose except
+            require the recipient to keep the personal information private, and
+            prohibit using the disclosed information for any purpose except
             performing the contract. In the preceding twelve (12) months,
             Company has disclosed personal information for a business purpose to
             the categories of third parties indicated in the chart below.
